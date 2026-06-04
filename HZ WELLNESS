@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HZ Wellness - Produits naturels et bio pour votre bien-être au quotidien. Découvrez notre Collagen Marine et Mega Mass. Livraison rapide partout au Maroc.">
+    <meta name="keywords" content="HZ Wellness, produits naturels, bio, bien-être, collagen, mega mass, Maroc, Casablanca, suppléments">
+    <meta name="author" content="HZ Wellness">
+    <meta property="og:title" content="HZ Wellness - Votre bien-être commence naturellement">
+    <meta property="og:description" content="Produits naturels premium pour améliorer votre santé, énergie et qualité de vie. Livraison au Maroc.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hzwellness.ma">
+    <meta name="theme-color" content="#5a7c5a">
+    <title>HZ Wellness — Votre bien-être commence naturellement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sage: #7a9e7a;
+            --sage-light: #a8c5a8;
+            --sage-dark: #4a6b4a;
+            --forest: #2d4a2d;
+            --cream: #faf8f3;
+            --beige: #f0ebe3;
+            --sand: #e6dfd3;
+            --white: #ffffff;
+            --text: #2c2c2c;
+            --text-light: #6b6b6b;
+            --gold: #c9a96e;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --shadow-sm: 0 2px 8px rgba(45, 74, 45, 0.06);
+            --shadow-md: 0 8px 24px rgba(45, 74, 45, 0.10);
+            --shadow-lg: 0 16px 48px rgba(45, 74, 45, 0.14);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 600; line-height: 1.2; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+        ul { list-style: none; }
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(250, 248, 243, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(122, 158, 122, 0.12);
+            transition: var(--transition);
+        }
+        header.scrolled {
+            box-shadow: var(--shadow-sm);
+            background: rgba(250, 248, 243, 0.98);
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo img { height: 44px; width: auto; }
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--forest);
+            letter-spacing: -0.5px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text);
+            position: relative;
+            transition: var(--transition);
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px; left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--sage-dark);
+            transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-cta {
+            background: var(--forest);
+            color: var(--white) !important;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-cta:hover {
+            background: var(--sage-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        .nav-cta::after { display: none !important; }
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--forest);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--beige) 50%, #e8f0e8 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -10%; right: -5%;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(122,158,122,0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -10%; left: -10%;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(201,169,110,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-content { max-width: 560px; }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(122, 158, 122, 0.12);
+            color: var(--sage-dark);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        .hero-badge svg { width: 16px; height: 16px; }
+        .hero h1 {
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            color: var(--forest);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease-out 0.1s both;
+        }
+        .hero h1 span {
+            color: var(--sage-dark);
+            position: relative;
+        }
+        .hero h1 span::after {
+            content: '';
+            position: absolute;
+            bottom: 4px; left: 0; right: 0;
+            height: 8px;
+            background: rgba(122, 158, 122, 0.2);
+            border-radius: 4px;
+            z-index: -1;
+        }
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            line-height: 1.7;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary {
+            background: var(--forest);
+            color: var(--white);
+            box-shadow: 0 4px 16px rgba(45, 74, 45, 0.25);
+        }
+        .btn-primary:hover {
+            background: var(--sage-dark);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: var(--forest);
+            border: 2px solid var(--sage);
+        }
+        .btn-secondary:hover {
+            background: var(--sage);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        .hero-product-main {
+            width: 320px;
+            filter: drop-shadow(0 20px 40px rgba(45,74,45,0.2));
+            animation: floatProduct 6s ease-in-out infinite;
+            transition: var(--transition);
+        }
+        .hero-product-main:hover {
+            transform: scale(1.05);
+        }
+        .hero-product-secondary {
+            position: absolute;
+            width: 200px;
+            filter: drop-shadow(0 15px 30px rgba(45,74,45,0.15));
+            animation: floatProduct 7s ease-in-out infinite 1s;
+            right: -20px;
+            bottom: 20px;
+            transition: var(--transition);
+        }
+        .hero-product-secondary:hover {
+            transform: scale(1.08) rotate(3deg);
+        }
+        @keyframes floatProduct {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: var(--sage-dark);
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+        }
+        .scroll-indicator svg {
+            width: 24px; height: 24px;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        /* ===== SECTIONS COMMON ===== */
+        section { padding: 100px 0; position: relative; }
+        .section-header {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 60px;
+        }
+        .section-label {
+            display: inline-block;
+            color: var(--sage-dark);
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            position: relative;
+        }
+        .section-label::before, .section-label::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 30px;
+            height: 1px;
+            background: var(--sage-light);
+        }
+        .section-label::before { right: calc(100% + 12px); }
+        .section-label::after { left: calc(100% + 12px); }
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            color: var(--forest);
+            margin-bottom: 16px;
+        }
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+        }
+
+        /* ===== ABOUT ===== */
+        .about { background: var(--white); }
+        .about-text {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+        .feature-card {
+            text-align: center;
+            padding: 40px 24px;
+            border-radius: 20px;
+            background: var(--cream);
+            border: 1px solid rgba(122, 158, 122, 0.1);
+            transition: var(--transition);
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(122, 158, 122, 0.25);
+        }
+        .feature-icon {
+            width: 64px; height: 64px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, var(--sage-light), var(--sage));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            box-shadow: 0 8px 20px rgba(122, 158, 122, 0.3);
+        }
+        .feature-icon svg { width: 28px; height: 28px; }
+        .feature-card h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--forest);
+            margin-bottom: 8px;
+        }
+        .feature-card p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* ===== PRODUCTS ===== */
+        .products { background: linear-gradient(180deg, var(--cream) 0%, var(--beige) 100%); }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .product-card {
+            background: var(--white);
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(122, 158, 122, 0.1);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(122, 158, 122, 0.2);
+        }
+        .product-card.featured {
+            border: 2px solid var(--sage-light);
+            position: relative;
+        }
+        .product-card.featured::before {
+            content: 'Populaire';
+            position: absolute;
+            top: 16px; left: 16px;
+            background: var(--gold);
+            color: var(--white);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            z-index: 3;
+        }
+
+        /* Product Image Gallery */
+        .product-image {
+            position: relative;
+            background: linear-gradient(180deg, #f5f7f5 0%, var(--white) 100%);
+            padding: 40px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 320px;
+            overflow: hidden;
+        }
+        .product-image img {
+            max-height: 260px;
+            width: auto;
+            transition: var(--transition);
+            filter: drop-shadow(0 10px 20px rgba(45,74,45,0.15));
+        }
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+        .product-gallery {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px;
+            z-index: 2;
+        }
+        .gallery-thumb {
+            width: 56px;
+            height: 56px;
+            border-radius: 10px;
+            border: 2px solid transparent;
+            background: var(--white);
+            padding: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            object-fit: contain;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .gallery-thumb:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .gallery-thumb.active {
+            border-color: var(--sage);
+            box-shadow: 0 4px 12px rgba(122,158,122,0.2);
+        }
+        .gallery-label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+            margin-top: 4px;
+            text-align: center;
+            font-weight: 600;
+        }
+        .gallery-thumb-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .product-info {
+            padding: 28px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-info h3 {
+            font-size: 1.4rem;
+            color: var(--forest);
+            margin-bottom: 8px;
+        }
+        .product-info .product-desc {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 16px;
+            line-height: 1.6;
+            flex: 1;
+        }
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--sage-dark);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+        .product-price .currency { font-size: 1rem; font-weight: 500; }
+        .product-price .unit { font-size: 0.85rem; color: var(--text-light); font-weight: 400; }
+        .product-cta {
+            width: 100%;
+            justify-content: center;
+            background: var(--forest);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+        }
+        .product-cta:hover {
+            background: var(--sage-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        .product-placeholder {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+            color: var(--sage);
+        }
+        .product-placeholder svg {
+            width: 64px; height: 64px;
+            margin-bottom: 16px;
+            opacity: 0.5;
+        }
+        .product-placeholder span {
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials { background: var(--white); }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .testimonial-card {
+            background: var(--cream);
+            border: 1px solid rgba(122, 158, 122, 0.1);
+            border-radius: 20px;
+            padding: 32px;
+            transition: var(--transition);
+        }
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        .stars {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 16px;
+        }
+        .stars svg {
+            width: 18px; height: 18px;
+            color: var(--gold);
+            fill: var(--gold);
+        }
+        .testimonial-text {
+            font-size: 1rem;
+            color: var(--text);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .author-avatar {
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--sage-light), var(--sage));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+        .author-info h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--forest);
+        }
+        .author-info span {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* ===== FAQ ===== */
+        .faq { background: linear-gradient(180deg, var(--beige) 0%, var(--cream) 100%); }
+        .faq-container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: var(--white);
+            border-radius: 16px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(122, 158, 122, 0.1);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: rgba(122, 158, 122, 0.2);
+        }
+        .faq-question {
+            width: 100%;
+            padding: 24px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--forest);
+            text-align: left;
+            transition: var(--transition);
+        }
+        .faq-question:hover { color: var(--sage-dark); }
+        .faq-icon {
+            width: 24px; height: 24px;
+            color: var(--sage);
+            transition: var(--transition);
+            flex-shrink: 0;
+            margin-left: 16px;
+        }
+        .faq-item.active .faq-icon { transform: rotate(180deg); }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), padding 0.4s ease;
+            padding: 0 28px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 28px 24px;
+        }
+        .faq-answer p {
+            color: var(--text-light);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact { background: var(--white); }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .contact-info h2 {
+            font-size: 2.4rem;
+            color: var(--forest);
+            margin-bottom: 20px;
+        }
+        .contact-info p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 24px;
+            background: var(--cream);
+            border-radius: 16px;
+            border: 1px solid rgba(122, 158, 122, 0.1);
+            transition: var(--transition);
+        }
+        .contact-method:hover {
+            transform: translateX(8px);
+            border-color: rgba(122, 158, 122, 0.25);
+            box-shadow: var(--shadow-sm);
+        }
+        .contact-icon {
+            width: 48px; height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon.whatsapp { background: #e8f5e9; color: #25d366; }
+        .contact-icon.instagram { background: #fce4ec; color: #e1306c; }
+        .contact-icon.phone { background: #e3f2fd; color: #1976d2; }
+        .contact-icon svg { width: 24px; height: 24px; }
+        .contact-details h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--forest);
+            margin-bottom: 2px;
+        }
+        .contact-details span {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        .contact-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .contact-visual img {
+            max-width: 280px;
+            filter: drop-shadow(0 20px 40px rgba(45,74,45,0.15));
+            animation: floatProduct 7s ease-in-out infinite;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--forest);
+            color: rgba(255,255,255,0.8);
+            padding: 60px 0 24px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .footer-brand img { height: 48px; width: auto; filter: brightness(0) invert(1); }
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            max-width: 300px;
+            color: rgba(255,255,255,0.6);
+        }
+        .footer-links h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        .footer-links a {
+            display: block;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+        .footer-links a:hover { color: var(--white); padding-left: 4px; }
+        .footer-social {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        .footer-social a {
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .footer-social a:hover {
+            background: var(--white);
+            color: var(--forest);
+            transform: translateY(-3px);
+        }
+        .footer-social svg { width: 18px; height: 18px; }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* ===== FLOATING WHATSAPP ===== */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 999;
+            width: 60px; height: 60px;
+            background: #25d366;
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        .floating-whatsapp:hover {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+        }
+        .floating-whatsapp svg { width: 28px; height: 28px; }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* ===== ANIMATIONS SCROLL ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+            .hero-content { max-width: 100%; }
+            .hero-visual { order: -1; }
+            .hero-product-main { width: 260px; }
+            .hero-product-secondary { width: 160px; right: 10px; }
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+            .products-grid { grid-template-columns: 1fr; max-width: 500px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .mobile-toggle { display: flex; }
+            .nav-links {
+                position: fixed;
+                top: 80px; left: 0; right: 0;
+                background: var(--cream);
+                flex-direction: column;
+                padding: 24px;
+                gap: 20px;
+                box-shadow: var(--shadow-lg);
+                transform: translateY(-150%);
+                opacity: 0;
+                transition: var(--transition);
+                pointer-events: none;
+            }
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            .hero { padding: 100px 0 60px; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero-buttons { justify-content: center; }
+            section { padding: 60px 0; }
+            .features-grid { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; text-align: center; }
+            .contact-methods { align-items: center; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+            .floating-whatsapp { bottom: 20px; right: 20px; width: 52px; height: 52px; }
+            .product-image { min-height: 280px; }
+            .product-image img { max-height: 220px; }
+        }
+        @media (max-width: 480px) {
+            .hero-product-main { width: 200px; }
+            .hero-product-secondary { width: 120px; }
+            .btn { padding: 12px 24px; font-size: 0.85rem; }
+            .product-image { min-height: 240px; }
+            .product-image img { max-height: 180px; }
+            .gallery-thumb { width: 48px; height: 48px; }
+        }
+    </style>
+<base target="_blank">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="/mnt/agents/upload/LOGGO.png" alt="HZ Wellness Logo">
+                    <span class="logo-text">HZ Wellness</span>
+                </a>
+                <div class="nav-links" id="navLinks">
+                    <a href="#about">À propos</a>
+                    <a href="#products">Nos produits</a>
+                    <a href="#testimonials">Avis</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact">Contact</a>
+                    <a href="https://wa.me/212627952394" target="_blank" class="nav-cta">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Commander
+                    </a>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        Produit naturel premium
+                    </div>
+                    <h1>Votre <span>bien-être</span> commence naturellement</h1>
+                    <p class="hero-subtitle">Découvrez notre sélection de produits naturels conçus pour améliorer votre santé, votre énergie et votre qualité de vie au quotidien.</p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/212627952394" target="_blank" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Commander sur WhatsApp
+                        </a>
+                        <a href="#products" class="btn btn-secondary">Découvrir nos produits</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img src="/mnt/agents/upload/mockup-capsule-white-2-main.png" alt="HZ Wellness Collagen Marine" class="hero-product-main">
+                    <img src="/mnt/agents/upload/mockup-capsule-white-2-main (1).png" alt="HZ Wellness Mega Mass" class="hero-product-secondary">
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Découvrir</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Notre philosophie</span>
+                <h2>Pourquoi choisir HZ Wellness ?</h2>
+            </div>
+            <p class="about-text reveal">Chez HZ Wellness, nous sélectionnons avec soin des produits naturels de qualité afin d'accompagner nos clients vers un mode de vie plus sain. Notre priorité est de proposer des solutions simples, efficaces et inspirées de la nature.</p>
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Produits naturels</h3>
+                    <p>Formules sans additifs chimiques, issues de sources naturelles pures et certifiées.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h3>Qualité premium</h3>
+                    <p>Sélection rigoureuse des ingrédients et contrôle qualité à chaque étape.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <h3>Livraison rapide</h3>
+                    <p>Expédition express partout au Maroc en 24-72h selon votre ville.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3>Satisfaction client</h3>
+                    <p>Service client réactif et politique de retour flexible pour votre tranquillité.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Nos solutions</span>
+                <h2>Nos Produits</h2>
+                <p>Des compléments alimentaires naturels conçus pour répondre à vos besoins spécifiques.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1: Collagen Marine -->
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="product-image">
+                        <img id="collagen-main-img" src="/mnt/agents/upload/mockup-capsule-white-2-main.png" alt="Collagen Marine HZ Wellness - Face avant">
+                        <div class="product-gallery">
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb active" src="/mnt/agents/upload/mockup-capsule-white-2-main.png" alt="Face avant" onclick="switchImage('collagen-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-main.png')">
+                                <span class="gallery-label">Face</span>
+                            </div>
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb" src="/mnt/agents/upload/mockup-capsule-white-2-left.png" alt="Côté gauche" onclick="switchImage('collagen-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-left.png')">
+                                <span class="gallery-label">Dos</span>
+                            </div>
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb" src="/mnt/agents/upload/mockup-capsule-white-2-right.png" alt="Côté droit" onclick="switchImage('collagen-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-right.png')">
+                                <span class="gallery-label">Ingrédients</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Collagen Marine</h3>
+                        <p class="product-desc">Collagène marin hydrolysé enrichi en vitamine C. Soutient la santé de la peau, des cheveux, des ongles et des articulations.</p>
+                        <div class="product-price">
+                            <span class="currency">100</span>
+                            <span class="unit">DH</span>
+                        </div>
+                        <a href="https://wa.me/212627952394?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Collagen%20Marine%20%C3%A0%20100DH" target="_blank" class="product-cta">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Commander
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 2: Mega Mass -->
+                <div class="product-card featured reveal reveal-delay-2">
+                    <div class="product-image">
+                        <img id="mega-main-img" src="/mnt/agents/upload/mockup-capsule-white-2-main (1).png" alt="Mega Mass HZ Wellness - Face avant">
+                        <div class="product-gallery">
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb active" src="/mnt/agents/upload/mockup-capsule-white-2-main (1).png" alt="Face avant" onclick="switchImage('mega-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-main (1).png')">
+                                <span class="gallery-label">Face</span>
+                            </div>
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb" src="/mnt/agents/upload/mockup-capsule-white-2-left (1).png" alt="Côté gauche" onclick="switchImage('mega-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-left (1).png')">
+                                <span class="gallery-label">Dos</span>
+                            </div>
+                            <div class="gallery-thumb-wrap">
+                                <img class="gallery-thumb" src="/mnt/agents/upload/mockup-capsule-white-2-right (1).png" alt="Côté droit" onclick="switchImage('mega-main-img', this, '/mnt/agents/upload/mockup-capsule-white-2-right (1).png')">
+                                <span class="gallery-label">Ingrédients</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mega Mass</h3>
+                        <p class="product-desc">Mélange puissant de protéine de lactosérum, créatine et collagène. Idéal pour la prise de masse musculaire et la récupération.</p>
+                        <div class="product-price">
+                            <span class="currency">149</span>
+                            <span class="unit">DH</span>
+                        </div>
+                        <a href="https://wa.me/212627952394?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Mega%20Mass%20%C3%A0%20149DH" target="_blank" class="product-cta">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Commander
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Témoignages</span>
+                <h2>Ce que disent nos clients</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Très satisfait de mon achat. Produit de qualité et livraison rapide à Casablanca."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">YB</div>
+                        <div class="author-info">
+                            <h4>Yassine B.</h4>
+                            <span>Casablanca</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Je recommande fortement HZ Wellness. Service sérieux et excellent suivi."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SE</div>
+                        <div class="author-info">
+                            <h4>Salma E.</h4>
+                            <span>Rabat</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Résultats visibles rapidement. Je commanderai encore sans hésiter."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MA</div>
+                        <div class="author-info">
+                            <h4>Mehdi A.</h4>
+                            <span>Marrakech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-4">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Packaging soigné et produits conformes à la description. Une marque de confiance."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div class="author-info">
+                            <h4>Sara L.</h4>
+                            <span>Tanger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Questions</span>
+                <h2>FAQ</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item reveal">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Les produits sont-ils naturels ?
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui, tous nos produits sont formulés à base d'ingrédients naturels. Le Collagen Marine contient du collagène marin hydrolysé, de la vitamine C et du stevia comme édulcorant naturel. Le Mega Mass combine protéine de lactosérum, créatine et extraits naturels de fenugrec.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Livrez-vous partout au Maroc ?
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument. Nous livrons dans toutes les villes du Maroc : Casablanca, Rabat, Marrakech, Tanger, Agadir, Fès et partout ailleurs. Les frais de livraison varient selon la ville et sont gratuits à partir d'un certain montant.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Quel est le délai de livraison ?
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Le délai de livraison est généralement de 24 à 48 heures pour les grandes villes (Casablanca, Rabat, Marrakech) et de 48 à 72 heures pour les autres régions du Maroc. Vous recevrez un numéro de suivi pour tracer votre colis.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Comment commander ?
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>C'est très simple ! Cliquez sur le bouton "Commander" du produit de votre choix ou sur le bouton WhatsApp flottant. Envoyez-nous un message avec le produit souhaité et votre adresse. Nous confirmons votre commande et vous livrons dans les plus brefs délais. Paiement à la livraison disponible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Contactez-nous</h2>
+                    <p>Notre équipe est disponible pour répondre à toutes vos questions. N'hésitez pas à nous contacter par WhatsApp ou Instagram.</p>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/212627952394" target="_blank" class="contact-method">
+                            <div class="contact-icon whatsapp">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <span>06 27 95 23 94</span>
+                            </div>
+                        </a>
+                        <a href="https://instagram.com/HZ.wellness" target="_blank" class="contact-method">
+                            <div class="contact-icon instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Instagram</h4>
+                                <span>@HZ.wellness</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-icon phone">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Téléphone</h4>
+                                <span>+212 6 27 95 23 94</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-visual reveal reveal-delay-2">
+                    <img src="/mnt/agents/upload/LOGGO.png" alt="HZ Wellness Logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="/mnt/agents/upload/LOGGO.png" alt="HZ Wellness">
+                    <p>Votre bien-être commence naturellement. Des produits bio et naturels sélectionnés avec soin pour votre santé quotidienne.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/HZ.wellness" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://wa.me/212627952394" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#about">À propos</a>
+                    <a href="#products">Nos produits</a>
+                    <a href="#testimonials">Avis clients</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Légal</h4>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Conditions de vente</a>
+                    <a href="#">Politique de retour</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="https://wa.me/212627952394" target="_blank">WhatsApp : 06 27 95 23 94</a>
+                    <a href="https://instagram.com/HZ.wellness" target="_blank">@HZ.wellness</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 HZ Wellness. Tous droits réservés.</p>
+                <p>Conçu avec soin au Maroc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/212627952394" target="_blank" class="floating-whatsapp" aria-label="Commander sur WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // FAQ Accordion
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            const isActive = item.classList.contains('active');
+
+            // Close all
+            document.querySelectorAll('.faq-item').forEach(faq => {
+                faq.classList.remove('active');
+            });
+
+            // Open clicked if wasn't active
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Product Image Gallery Switcher
+        function switchImage(mainImgId, thumb, src) {
+            const mainImg = document.getElementById(mainImgId);
+            if (!mainImg) return;
+
+            // Fade out
+            mainImg.style.opacity = '0.7';
+            mainImg.style.transform = 'scale(0.98)';
+
+            setTimeout(() => {
+                mainImg.src = src;
+                mainImg.style.opacity = '1';
+                mainImg.style.transform = 'scale(1)';
+            }, 150);
+
+            // Update active thumb
+            const allThumbs = thumb.closest('.product-gallery').querySelectorAll('.gallery-thumb');
+            allThumbs.forEach(t => t.classList.remove('active'));
+            thumb.classList.add('active');
+        }
+
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Parallax effect for hero products
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroMain = document.querySelector('.hero-product-main');
+            const heroSecondary = document.querySelector('.hero-product-secondary');
+            if (heroMain && heroSecondary && scrolled < window.innerHeight) {
+                heroMain.style.transform = `translateY(${scrolled * 0.05}px)`;
+                heroSecondary.style.transform = `translateY(${scrolled * 0.08}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
